@@ -2,7 +2,7 @@
 
 Slack bot built with **Node.js**, **TypeScript**, and **Slack Bolt**
 
-##Features
+## Features
 
 - **Channel Welcomer (`member_joined_channel`)**: Greets new members
 - **Secret Word Listener (`app.message`)**: Replies with a mention when a message matches `/vasko/i`.
